@@ -1,0 +1,255 @@
+@charset "UTF-8";
+/*浏览器样式重置*/
+body {
+	margin:0;
+	font:12px/1.8 Tahoma, Geneva, '\5B8B\4F53';
+	color:#333;
+}
+html:root body,
+html:root input,
+html:root button,
+html:root textarea,
+html:root select { font-family:Tahoma, Geneva, '\5fae\8f6f\96c5\9ed1', '\5B8B\4F53'; }
+form,
+ul,
+ol,
+li,
+dl,
+dt,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+	margin:0;
+	padding:0;
+	list-style:none;
+}
+a {
+	text-decoration:none;
+	color:#3A76C6;
+	outline:none;
+}
+a:hover {
+	text-decoration:underline;
+	color:#F60;
+}
+a img { border:none; }
+i,
+em { font-style:normal; }
+.fl { float:left; }
+.fr { float:right; }
+/**/
+
+/*表单元素*/
+input,
+textarea,
+button {
+	margin:0;
+	font-size:12px;
+}
+.text,
+textarea {
+	font-size:12px;
+	color:#151515;
+	border:1px solid;
+	border-color:#AFAFAF #D6D6D6 #D6D6D6 #AFAFAF;
+	background:#FFF;
+}
+.text {
+	width:170px;
+	height:14px;
+	padding:7px;
+	line-height:14px;
+}
+textarea {
+	width:270px;
+	height:100px;
+	padding:5px 7px;
+	line-height:20px;
+	font-size:14px;
+	overflow:auto;
+	resize:none;
+}
+.text:focus,
+textarea:focus {
+	outline:none;
+	border-color:#5B91D3 #74A5E1 #74A5E1 #5B91D3;
+	box-shadow:0 0 5px #74A5E1;
+}
+/*按钮*/
+button { cursor:pointer; }
+button b,
+button i { display:none; }
+.button {
+	position:relative;
+	display:inline-block;
+	width:156px;
+	height:50px;
+	text-indent:58px;
+	line-height:50px;
+	font-size:18px;
+	color:#FFF;
+	border:0 none;
+	border-radius:3px;
+	background:#2AA0F4;
+	background:-webkit-linear-gradient(top, #2AA0F4, #158ADE);
+	background:-moz-linear-gradient(top, #2AA0F4, #158ADE);
+	background:-o-linear-gradient(top, #2AA0F4, #158ADE);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#2AA0F4', endColorstr='#158ADE');
+}
+.button:hover {
+	text-decoration:none;
+	color:#FFF;
+	background:#2A96E2;
+	background:-webkit-linear-gradient(top, #2A96E2, #0E66A5);
+	background:-moz-linear-gradient(top, #2A96E2, #0E66A5);
+	background:-o-linear-gradient(top, #2A96E2, #0E66A5);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#2A96E2', endColorstr='#0E66A5');
+}
+.btn-green {
+	background:#52C035;
+	background:-webkit-linear-gradient(top, #52C035, #4BAC32);
+	background:-moz-linear-gradient(top, #52C035, #4BAC32);
+	background:-o-linear-gradient(top, #52C035, #4BAC32);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#52C035', endColorstr='#4BAC32');
+}
+.btn-green:hover {
+	background:#35B314;
+	background:-webkit-linear-gradient(top, #35B314, #227D12);
+	background:-moz-linear-gradient(top, #35B314, #227D12);
+	background:-o-linear-gradient(top, #35B314, #227D12);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#35B314', endColorstr='#227D12');
+}
+.btn-orange {
+	background:#FD9335;
+	background:-webkit-linear-gradient(top, #FD9335, #FD6A30);
+	background:-moz-linear-gradient(top, #FD9335, #FD6A30);
+	background:-o-linear-gradient(top, #FD9335, #FD6A30);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#FD9335', endColorstr='#FD6A30');
+}
+.btn-orange:hover {
+	background:#FD8535;
+	background:-webkit-linear-gradient(top, #FD8535, #D83B20);
+	background:-moz-linear-gradient(top, #FD8535, #D83B20);
+	background:-o-linear-gradient(top, #FD8535, #D83B20);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#FD8535', endColorstr='#D83B20');
+}
+.btn-light {
+	background:#9CCFF4;
+	background:-webkit-linear-gradient(top, #9CCFF4, #70B9EE);
+	background:-moz-linear-gradient(top, #9CCFF4, #70B9EE);
+	background:-o-linear-gradient(top, #9CCFF4, #70B9EE);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#9CCFF4', endColorstr='#70B9EE');
+}
+.btn-light:hover {
+	background:#6CB6EA;
+	background:-webkit-linear-gradient(top, #6CB6EA, #3BA0E8);
+	background:-moz-linear-gradient(top, #6CB6EA, #3BA0E8);
+	background:-o-linear-gradient(top, #6CB6EA, #3BA0E8);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#6CB6EA', endColorstr='#3BA0E8');
+}
+.btn-gray {
+	width:78px;
+	height:22px;
+	line-height:22px;
+	text-indent:23px;
+	font-size:12px;
+	color:#555;
+	border:1px solid #C5C5C5;
+	background:#F9F9F9;
+	background:-webkit-linear-gradient(top, #F9F9F9, #E4E4E4);
+	background:-moz-linear-gradient(top, #F9F9F9, #E4E4E4);
+	background:-o-linear-gradient(top, #F9F9F9, #E4E4E4);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#F9F9F9', endColorstr='#E4E4E4');
+}
+.btn-gray:hover {
+	color:#555;
+	background:#F0F0F0;
+	background:-webkit-linear-gradient(top, #F0F0F0, #DEDEDE);
+	background:-moz-linear-gradient(top, #F0F0F0, #DEDEDE);
+	background:-o-linear-gradient(top, #F0F0F0, #DEDEDE);
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#F0F0F0', endColorstr='#DEDEDE');
+}
+.button .icon {
+	position:absolute;
+	top:12px;
+	left:20px;
+}
+.btn-gray .icon {
+	top:3px;
+	left:5px;
+	width:16px;
+	height:16px;
+}
+/*图标*/
+.icon {
+	display:inline-block;
+	width:26px;
+	height:26px;
+	overflow:hidden;
+	background-image:url(ico_main.png);
+	background-repeat:no-repeat;
+}
+.ico-udown { background-position:0 0; }
+.ico-fav { background-position:-90px 0; }
+.ico-add { background-position:-120px 0; }
+.ico-offline { background-position:-170px -60px; }
+.ico-msg { background-position:-120px -20px; }
+.ico-circle { background-position:-120px -40px; }
+.ico-tencent { background-position:-140px -40px; }
+.ico-sina { background-position:-160px -40px; }
+.ico-err {
+	width:12px;
+	height:12px;
+	background-position:-90px -40px;
+}
+.ico-complaint,
+.ico-report {
+	width:60px;
+	height:66px;
+	background-position:0 -60px;
+}
+.ico-complaint { background-position:-60px -60px; }
+.ico-normal { background:url(http://www.x5zss.com/www.x5et.com/images/ico_download_normal.gif) no-repeat center center; }
+.ico-fast { background:url(http://www.x5zss.com/www.x5et.com/images/ico_download_fast.gif) no-repeat center center; }
+/**/
+
+/**文件下载**/
+.download-box {
+	width:669px;
+	margin-bottom:10px;
+	overflow:hidden;
+}
+.download-box ul { width:684px; }
+.download-box li {
+	float:left;
+	width:156px;
+	margin-right:15px;
+}
+.download-box .button {
+	display:block;
+	margin-bottom:8px;
+}
+.download-box li span {
+	position:relative;
+	display:block;
+	width:154px;
+	height:25px;
+	line-height:25px;
+	text-align:center;
+	color:#8A806D;
+	border:1px solid #E4DEC1;
+	background:#FFF7D4;
+}
+.download-box li span i {
+	position:absolute;
+	top:-4px;
+	left:29px;
+	width:7px;
+	height:4px;
+	overflow:hidden;
+	background:url(ico_maio.png) no-repeat 0 -36px;
+}

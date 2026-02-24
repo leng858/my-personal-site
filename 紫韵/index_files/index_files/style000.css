@@ -1,0 +1,68 @@
+#enetMeng_70e,#enetMeng_70e a,#enetMeng_70e td,#enetMeng_70e tr,#enetMeng_70e table,#enetMeng_70e div{
+	height:auto;
+	width:auto;
+	display:inline;
+	overflow:visible;
+	}
+.left_img{
+	border:0px;
+	width:72px;
+	height:23px;
+}
+.right_img{
+	border:0px;
+	width:186px;
+	height:23px;
+}
+.close{
+	margin:0px;
+	padding:0px;
+	position:absolute;
+	z-index:999999;
+	top:-15px;
+	right:5px;
+}
+.close img{
+border:0px;
+cursor:pointer;
+margin:0px;
+padding:0px;
+}
+#enetMeng_70e .logo_70e{
+	margin:0px;
+	padding:0px;
+	position:absolute;
+	z-index:2147483650;
+	right:0px;
+	bottom:0px;
+}
+#enetMeng_70e .logo_70e img{
+	border:0px;
+	margin:0px;
+	padding:0px;
+}
+#tc_70e_url_cpc{
+	display:none;
+}
+#hideimg{
+	position:absolute; 
+	z-index: 2147483647;
+	bottom:0;
+	right:0;
+	display:none;
+	cursor:pointer;
+}
+#hideimg img{
+border:0px;
+}
+.xuanzhuan{
+	position:absolute;
+	z-index:2147483650;
+	left:0px;
+	bottom:0px;
+}
+.xuanzhuan img{
+	margin:0px;
+	padding:0px;
+	border:0px;
+}
